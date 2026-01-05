@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Portfólio | Matheus Nunes Alves</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root {
+    --bg: #ffffff;
+    --text: #1e293b;
+    --primary: #2563eb;
+    --card: #f1f5f9;
+}
+
+.dark {
+    --bg: #0f172a;
+    --text: #e5e7eb;
+    --card: #1e293b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.4s;
+}
+
+/* HEADER COM IMAGEM */
+header {
+    background:
+      linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      url('https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 110px 20px;
+    text-align: center;
+    position: relative;
+}
+
+header h1 {
+    font-size: 2.6rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* BOTÃO DARK/LIGHT */
+.toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: white;
+    color: #2563eb;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* SEÇÕES */
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 70px 20px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.8s;
+}
+
+section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+h2 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+/* PROJETOS */
+.projetos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--primary);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.whatsapp svg {
+    width: 28px;
+    fill: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <button class="toggle" onclick="toggleMode()">🌙 / ☀️</button>
+    <h1>Matheus Nunes Alves</h1>
+    <p>Desenvolvedor em início de carreira | HTML • CSS • JavaScript</p>
+</header>
+
+<section>
+    <h2>Sobre mim</h2>
+    <p>
+        Sou <strong>Matheus Nunes Alves</strong>, desenvolvedor em início de carreira, com foco em
+        <strong>desenvolvimento web</strong>. Estudo e pratico HTML, CSS e JavaScript,
+        buscando criar interfaces organizadas, funcionais e com boa experiência para o usuário.
+        <br><br>
+        Minha jornada na programação começou a partir de <strong>problemas reais vivenciados no ambiente profissional</strong>,
+        onde identifiquei a necessidade de sistemas internos para melhorar processos como controle de estoque
+        e fidelização de clientes. A partir disso, passei a desenvolver soluções próprias,
+        transformando desafios do dia a dia em projetos práticos.
+        <br><br>
+        Durante esse processo, utilizei <strong>inteligência artificial como apoio no desenvolvimento</strong>,
+        o que me ajudou a reduzir erros, melhorar a lógica do código e acelerar meu aprendizado,
+        sempre buscando compreender o funcionamento das soluções implementadas.
+        <br><br>
+        Atualmente, busco uma oportunidade como <strong>desenvolvedor júnior ou estagiário</strong>,
+        onde eu possa evoluir tecnicamente, aprender com profissionais mais experientes
+        e contribuir com soluções simples, eficientes e bem estruturadas.
+    </p>
+</section>
+
+<section>
+    <h2>Projetos</h2>
+
+    <div class="projetos">
+        <div class="card">
+            <h3>Controle de Estoque</h3>
+            <p>
+                Sistema desenvolvido para resolver problemas de gestão de estoque em um ambiente profissional,
+                reduzindo erros e melhorando a organização dos processos internos.
+            </p>
+            <a href="https://esot.lovable.app" target="_blank">Ver projeto</a>
+        </div>
+
+        <div class="card">
+            <h3>Sistema de Fidelidade</h3>
+            <p>
+                Sistema de fidelidade criado para cadastro e gerenciamento de clientes recorrentes,
+                auxiliando estratégias de relacionamento e organização interna.
+            </p>
+            <a href="https://vibe-points.lovable.app" target="_blank">Ver projeto</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 • Matheus Nunes Alves
+</footer>
+
+<div class="whatsapp" onclick="window.open('https://wa.me/5511988278891')">
+    <svg viewBox="0 0 32 32">
+        <path d="M19.11 17.91c-.28-.14-1.64-.81-1.9-.9-.26-.1-.45-.14-.64.14-.19.28-.73.9-.9 1.09-.17.19-.33.21-.61.07-.28-.14-1.19-.44-2.27-1.4-.84-.75-1.4-1.67-1.57-1.95-.16-.28-.02-.43.12-.57.12-.12.28-.33.42-.49.14-.17.19-.28.28-.47.1-.19.05-.35-.02-.49-.07-.14-.64-1.54-.88-2.11-.23-.55-.47-.47-.64-.48h-.55c-.19 0-.49.07-.75.35-.26.28-.98.96-.98 2.34 0 1.38 1.01 2.72 1.15 2.91.14.19 1.99 3.03 4.83 4.25.68.29 1.21.47 1.62.6.68.22 1.3.19 1.79.12.55-.08 1.64-.67 1.87-1.32.23-.65.23-1.21.16-1.32-.07-.11-.26-.18-.54-.32z"/>
+        <path d="M16 3C8.83 3 3 8.83 3 16c0 2.82.74 5.47 2.03 7.76L3 29l5.4-1.99A12.9 12.9 0 0016 29c7.17 0 13-5.83 13-13S23.17 3 16 3zm0 23.5c-2.35 0-4.53-.67-6.37-1.82l-.45-.28-3.2 1.18 1.15-3.11-.29-.48A10.4 10.4 0 015.6 16C5.6 10.83 9.83 6.6 16 6.6S26.4 10.83 26.4 16 22.17 26.5 16 26.5z"/>
+    </svg>
+</div>
+
+<script>
+function toggleMode() {
+    document.body.classList.toggle("dark");
+}
+
+const sections = document.querySelectorAll("section");
+
+function showSections() {
+    const trigger = window.innerHeight * 0.85;
+    sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < trigger) {
+            sec.classList.add("show");
+        }
+    });
+}
+
+window.addEventListener("scroll", showSections);
+showSections();
+</script>
+
+</body>
+</html>
